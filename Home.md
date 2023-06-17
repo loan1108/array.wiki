@@ -165,3 +165,41 @@
     </script>
 </body>
 </html>
+
+//Bài thực hành 5 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse array</title>
+</head>
+
+<body>
+    <script>
+        function reverseArray() {
+            let numbers = [-3, 5, 1, 3, 2, 10];
+            // let reverse = []
+            // for (let i = 0; i < numbers.length; i++) {
+            //     reverse[i] = numbers[numbers.length- 1 -i];
+                
+            // }
+            // document.write(reverse)
+            let first = 0; 
+            let last = numbers.length - 1; 
+            while(first < last){
+                let b = numbers[first]; 
+                numbers[first] = numbers[last];
+                numbers[last] = b;
+                first++;
+                last--;
+            }
+            document.write(numbers)
+        }
+        reverseArray();
+
+    </script>
+</body>
+
+</html>
