@@ -203,3 +203,78 @@
 </body>
 
 </html>
+
+//Bai 7: Ham co san
+
+-bai 1
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noi chuoi</title>
+</head>
+<body>
+    <script>
+        let myColor = ["Red", "Green", "White", "Black"];
+        myColor.toString();
+        document.write(myColor);
+    </script>
+</body>
+</html>
+
+-bai 2
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phan cach</title> 
+</head>
+<body>
+    <script>
+       let input = prompt("Input only number"); 
+       let number =[]
+       for(let i = 0; i < input.length; i++){
+        number.push(input[i])
+        if(input[i]%2==0 && input[i+1]% 2 ==0){
+            number.push("-");
+        }
+       }
+      console.log(number.join("")) 
+       
+    </script>
+</body>
+</html>
+
+-bai 3
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upper case</title>
+</head>
+
+<body>
+    <script>
+        let str = "The Quick Brown Fox";
+        let upper = "ABCDEFGHIKLMNOPQRSTUVWXYZ"
+        let lower = "abcdefghiklmnopqrstuvwxyz"
+        let arr =[]
+       for(let i = 0; i< str.length; i++){
+        if(upper.indexOf(str[i]) !== -1){
+            arr.push(str[i].toLowerCase());
+        }else if(lower.indexOf(str[i]) !==1){
+            arr.push(str[i].toUpperCase())
+        }else{
+            arr.push(str[i])
+        }
+       }
+       let newStr = arr.join("")
+       console.log(newStr)
+    </script>
+</body>
+
+</html>
